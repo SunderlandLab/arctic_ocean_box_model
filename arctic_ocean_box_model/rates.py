@@ -71,14 +71,14 @@ rates= {
     'dmhg_diffusion_from_deep': (kM_diff_de_ss, 'dmhg_deep_ocean', 'dmhg_subsurface_ocean'), 
     
     #Settling. Soerensen et al. 2016 unless otherwise noted
-    'hg2_settling_to_subsurface': (3*k_settling_Hg2_so_ss, 'hg2_surface_ocean', 'hg2_subsurface_ocean'), #Dastoor et al. 2022
-    'mmhg_settling_to_subsurface': (3*k_settling_MeHg_so_ss, 'mmhg_surface_ocean', 'mmhg_subsurface_ocean'), #Dastoor et al. 2022
-    'hg2_settling_to_deep': (1.7*k_settling_Hg2_ss_de, 'hg2_subsurface_ocean', 'hg2_deep_ocean'),#Dastoor et al. 2022
-    'mmhg_settling_to_deep': (1.7*k_settling_MeHg_ss_de, 'mmhg_subsurface_ocean', 'mmhg_deep_ocean'),#Dastoor et al. 2022
-    'hg2_settling_to_shelf': (1.7*k_settling_Hg2_ss_shelf, 'hg2_subsurface_ocean', 'hg2_shelf_sediment'),#Dastoor et al. 2022
-    'mmhg_settling_to_shelf': (1.7*k_settling_MeHg_ss_shelf, 'mmhg_subsurface_ocean', 'mmhg_shelf_sediment'),#Dastoor et al. 2022
-    'hg2_settling_to_deep_sediment': (k_settling_Hg2_de_deep, 'hg2_deep_ocean', 'hg2_deep_sediment'),#Dastoor et al. 2022
-    'mmhg_settling_to_deep_sediment': (k_settling_MeHg_de_deep, 'mmhg_deep_ocean', 'mmhg_deep_sediment'),#Dastoor et al. 2022
+    'hg2_settling_to_subsurface': (3*k_settling_Hg2_so_ss, 'hg2_surface_ocean', 'hg2_subsurface_ocean'), # Changed to keep in line with Dastoor 2022 deep ocean budget
+    'mmhg_settling_to_subsurface': (3*k_settling_MeHg_so_ss, 'mmhg_surface_ocean', 'mmhg_subsurface_ocean'), # Changed to keep in line with Dastoor 2022 deep ocean budget
+    'hg2_settling_to_deep': (1.7*k_settling_Hg2_ss_de, 'hg2_subsurface_ocean', 'hg2_deep_ocean'),# Changed to keep in line with Dastoor 2022 deep ocean budget
+    'mmhg_settling_to_deep': (1.7*k_settling_MeHg_ss_de, 'mmhg_subsurface_ocean', 'mmhg_deep_ocean'),# Changed to keep in line with Dastoor 2022 deep ocean budget
+    'hg2_settling_to_shelf': (1.7*k_settling_Hg2_ss_shelf, 'hg2_subsurface_ocean', 'hg2_shelf_sediment'),# Changed to keep in line with Dastoor 2022 deep ocean budget
+    'mmhg_settling_to_shelf': (1.7*k_settling_MeHg_ss_shelf, 'mmhg_subsurface_ocean', 'mmhg_shelf_sediment'),# Changed to keep in line with Dastoor 2022 deep ocean budget
+    'hg2_settling_to_deep_sediment': (k_settling_Hg2_de_deep, 'hg2_deep_ocean', 'hg2_deep_sediment'),
+    'mmhg_settling_to_deep_sediment': (k_settling_MeHg_de_deep, 'mmhg_deep_ocean', 'mmhg_deep_sediment'),
     
     #Sediments. Soerensen et al. 2016 unless otherwise noted
     'hg2_burial_shelf': (kM_burial[0], 'hg2_shelf_sediment', 'out'),
@@ -99,20 +99,20 @@ rates= {
     'hg2_flow_to_North_Atlantic_surface': (k_outflow_so, 'hg2_surface_ocean', 'out'),
     'mmhg_flow_to_North_Atlantic_surface': (k_outflow_so, 'mmhg_surface_ocean', 'out'),
     'dmhg_flow_to_North_Atlantic_surface': (k_outflow_so, 'dmhg_surface_ocean', 'out'),
-    'hg0_flow_to_North_Atlantic_subsurface': (k_outflow_ss*1.3, 'hg0_subsurface_ocean', 'out'),
-    'hg2_flow_to_North_Atlantic_subsurface': (k_outflow_ss*1.3, 'hg2_subsurface_ocean', 'out'),
-    'mmhg_flow_to_North_Atlantic_subsurface': (k_outflow_ss*1.3, 'mmhg_subsurface_ocean', 'out'),
-    'dmhg_flow_to_North_Atlantic_subsurface': (k_outflow_ss*1.3, 'dmhg_subsurface_ocean', 'out'),
+    'hg0_flow_to_North_Atlantic_subsurface': (k_outflow_ss*1.3, 'hg0_subsurface_ocean', 'out'), # Changed to keep in line with Dastoor 2022 deep ocean budget
+    'hg2_flow_to_North_Atlantic_subsurface': (k_outflow_ss*1.3, 'hg2_subsurface_ocean', 'out'), # Changed to keep in line with Dastoor 2022 deep ocean budget
+    'mmhg_flow_to_North_Atlantic_subsurface': (k_outflow_ss*1.3, 'mmhg_subsurface_ocean', 'out'), # Changed to keep in line with Dastoor 2022 deep ocean budget
+    'dmhg_flow_to_North_Atlantic_subsurface': (k_outflow_ss*1.3, 'dmhg_subsurface_ocean', 'out'), # Changed to keep in line with Dastoor 2022 deep ocean budget
     'hg0_flow_to_deep': (k_flow_ss_de, 'hg0_subsurface_ocean', 'hg0_deep_ocean'),
     'hg2_flow_to_deep': (k_flow_ss_de, 'hg2_subsurface_ocean', 'hg2_deep_ocean'),
     'mmhg_flow_to_deep': (k_flow_ss_de, 'mmhg_subsurface_ocean', 'mmhg_deep_ocean'),
     'dmhg_flow_to_deep': (k_flow_ss_de, 'dmhg_subsurface_ocean', 'dmhg_deep_ocean'),
     'hg0_flow_to_North_Atlantic_deep': (k_outflow_de*1.3, 'hg0_deep_ocean', 'out'), # Changed to keep in line with Dastoor 2022 deep ocean budget
-    'hg2_flow_to_North_Atlantic_deep': (k_outflow_de*1.3, 'hg2_deep_ocean', 'out'),
-    'mmhg_flow_to_North_Atlantic_deep': (k_outflow_de*1.3, 'mmhg_deep_ocean', 'out'),
-    'dmhg_flow_to_North_Atlantic_deep': (k_outflow_de*1.3, 'dmhg_deep_ocean', 'out'),
+    'hg2_flow_to_North_Atlantic_deep': (k_outflow_de*1.3, 'hg2_deep_ocean', 'out'), # Changed to keep in line with Dastoor 2022 deep ocean budget
+    'mmhg_flow_to_North_Atlantic_deep': (k_outflow_de*1.3, 'mmhg_deep_ocean', 'out'), # Changed to keep in line with Dastoor 2022 deep ocean budget
+    'dmhg_flow_to_North_Atlantic_deep': (k_outflow_de*1.3, 'dmhg_deep_ocean', 'out'), # Changed to keep in line with Dastoor 2022 deep ocean budget
 
-    #Chemistry. Soerensen et al. 2016 unless otherwise noted
+    #Chemistry. Best estimate
     'hg0_oxidation_surface': (8300/8.0, 'hg0_surface_ocean', 'hg2_surface_ocean'),
     'hg2_reduction_surface': (8390/73, 'hg2_surface_ocean', 'hg0_surface_ocean'),
     'hg2_methylation_surface': (5/73, 'hg2_surface_ocean', 'mmhg_surface_ocean'),
